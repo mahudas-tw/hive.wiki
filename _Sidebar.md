@@ -3,3 +3,4 @@
 + [Cloud Run規則](https://github.com/mahudas-tw/hive/wiki/Cloud-Run%E8%A6%8F%E5%89%87)
 
 # 文件
++ [GCS CORS設定](https://github.com/mahudas-tw/hive/wiki/GCS-CORS%E8%A8%AD%E5%AE%9A)
