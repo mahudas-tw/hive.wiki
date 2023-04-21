@@ -6,4 +6,5 @@
 + [GCS CORS設定](https://github.com/mahudas-tw/hive/wiki/GCS-CORS%E8%A8%AD%E5%AE%9A)
 + [NPM Publish設定](https://github.com/mahudas-tw/hive/wiki/NPM-publish%E8%A8%AD%E5%AE%9A)
 + [Redis架設](https://github.com/mahudas-tw/hive/wiki/Redis%E6%9E%B6%E8%A8%AD)
-+ [Atlas-GCP PVC設定]
++ [Atlas-GCP PVC設定](https://github.com/mahudas-tw/hive/wiki/Atlas---GCP-VPC%E8%A8%AD%E5%AE%9A)
+
