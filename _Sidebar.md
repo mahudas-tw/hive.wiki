@@ -2,7 +2,7 @@
 + [Git規範](https://github.com/mahudas-tw/hive/wiki/Git%E8%A6%8F%E7%AF%84)
 + [Cloud Run規則](https://github.com/mahudas-tw/hive/wiki/Cloud-Run%E8%A6%8F%E5%89%87)
 
-# 文件
+# 系統設定相關
 + [GCS CORS設定](https://github.com/mahudas-tw/hive/wiki/GCS-CORS%E8%A8%AD%E5%AE%9A)
 + [NPM Publish設定](https://github.com/mahudas-tw/hive/wiki/NPM-publish%E8%A8%AD%E5%AE%9A)
 + [Redis架設](https://github.com/mahudas-tw/hive/wiki/Redis%E6%9E%B6%E8%A8%AD)
