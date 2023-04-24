@@ -15,7 +15,9 @@
 **這部分的設定需要由Repo的擁有者才能進行設定。**  
 
 點擊Settings -> Secrets -> Actions -> 右上角New repository secret  
-Name輸入 `NPM_TOKEN`，Secret輸入從npm取得的token。 (公司的token會是用dev@medialand.tw這個使用者的token)
+Name輸入 `NPM_TOKEN`，Secret輸入從npm取得的token。  
+> 公司的token會是用dev@medialand.tw這個使用者的token
+> 此token連結[在此(Google Drive)](https://docs.google.com/document/d/1COgGzCSR0Sd8lSlYbR49sbFM6w19TBp3z15VHYvUnfc/edit?usp=sharing)
 
 ## 觸發Github Actions
 在`npm-publish.yml`裡有寫到觸發條件：
