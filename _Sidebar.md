@@ -10,4 +10,5 @@
 + [Atlas-GCP PVC設定](https://github.com/mahudas-tw/hive/wiki/Atlas---GCP-VPC%E8%A8%AD%E5%AE%9A)
 
 # 技術相關
++ [GIT](https://github.com/mahudas-tw/hive/wiki/git)
 
