@@ -11,4 +11,4 @@
 
 # 技術相關
 + [GIT](https://github.com/mahudas-tw/hive/wiki/git)
-
++ [BigQuery](https://github.com/mahudas-tw/hive/wiki/bigquery)
