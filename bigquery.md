@@ -10,3 +10,4 @@ SET OPTIONS (partition_expiration_days=365);
 ```
 bq update --clustering_fields=tool,qualifier,user_id my_dataset.my_table
 ```
+> 舊的資料不會套用到新的clustering，只有更改之後的資料才會生效
