@@ -7,10 +7,20 @@ sudo npm install pm2 -g
 sudo apt install git
 ```
 
-# 建立新使用者
+# 切換到共用帳號
+為了讓不同的夥伴連線進去後能access同樣的pm2(pm2是認帳號的)，所以不同的人連線進入後需要切換到一個共用帳號。  
+可以建立新的使用者或是直接切換成`root`操作:
+
+## 建立新使用者
 ```
 sudo useradd -G root -m webuser
 ```
+
+## 切換使用者
+```
+sudo su root // 或是webuser
+```
+
 
 # 安裝pm2-logrotate
 ```
