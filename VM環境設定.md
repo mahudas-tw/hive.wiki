@@ -29,7 +29,7 @@ pm2 install pm2-logrotate
 
 # 設定git remote
 ```
-git remote origin https:...git
+git remote add origin https://帳號:token@github.com/...git
 git fetch
 git pull origin main
 ```
