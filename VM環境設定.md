@@ -12,6 +12,11 @@ sudo apt install git
 sudo useradd -G root -m webuser
 ```
 
+# 安裝pm2-logrotate
+```
+pm2 install pm2-logrotate
+```
+
 # 設定git remote
 ```
 git add remote origin https:...git
