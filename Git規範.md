@@ -1,13 +1,21 @@
 # Git Flow
 常態分支為 main 與 dev。  
-每次有新的feature開發時，由dev建立新的分支，開發完成後需要發送PR，至少一人approve後由發PR者 **squash merge** 到dev分支。  
-已經合併到dev的feature分支在任務結束後進行刪除。  
+視情況開設「版本分支」或「功能分支」，這兩種分支基本上都是從 dev 開出。
+
+## 版本分支
+為事先已經規劃好且確定的版本內容，此時可以直接開設版本分支，命名規則為`v/`加上版本號，例如：`v/1.0.0`。
+
+## 功能分支
+非版本分支的功能開發(或修改)，可以用功能分支處理，命名規則為`feat/`加上trello或GitHub issue編號，例如：`feat/issue134`。  
+因此，不管是要開發新功能、重構甚至是測試，可以的話先發issue(或trello)，並指定給自己(或某個開發者)。  
+
+## 分支的commit與合併
+每個開發者可以在共同分支上自行建立自己的分支，開發完成後需要發送PR，至少一人approve後進行合併。  
+合併基本上都是 **squash merge** ，以減少節點數量。  
+已經合併到dev的分支在任務結束後進行刪除。  
 當dev開發到一定程度需要推進版本時，再merge到main，在main的節點上加上版本標籤，然後進行release。  
 ![](https://gitbook.tw/images/tw/gitflow/why-need-git-flow/flow.png)
 
-## issue
-基本上，feature的開發分支，盡量以issue的號碼命名。  
-因此，不管是要開發新功能、重構甚至是測試，請先發issue，並將issue指定給自己(或某個開發者)，讓其他人知道該issue會由誰處理。
 
 ## commit message
 為了避免編寫commit message過度花費時間，自行開發的分支裡的commit可以簡單描述就好，直到要PR進主分支時，就需要遵守編寫規範。  
