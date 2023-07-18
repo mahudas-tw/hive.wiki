@@ -11,8 +11,8 @@
 
 ## 分支的commit與合併
 每個開發者可以在共同分支上自行建立自己的分支，開發完成後需要發送PR，至少一人approve後進行合併。  
-合併基本上都是 **squash merge** ，以減少節點數量。  
-已經合併到dev的分支在任務結束後進行刪除。  
+合併基本上都是 **squash merge** ，以減少節點數量。已經合併的分支在任務結束後進行刪除。  
+
 當dev開發到一定程度需要推進版本時，再merge到main，在main的節點上加上版本標籤，然後進行release。  
 ![](https://gitbook.tw/images/tw/gitflow/why-need-git-flow/flow.png)
 
