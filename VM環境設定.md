@@ -21,11 +21,13 @@ sudo useradd -G root -m webuser
 sudo su root // 或是webuser
 ```
 
-
 # 安裝pm2-logrotate
 ```
 pm2 install pm2-logrotate
 ```
+
+# web檔案放置路徑
+請放置在 `/var/www` 目錄之下，如果沒有該目錄，請以「共同帳號」的身份建立(或是建立後給予存取權)
 
 # 設定git remote
 ```
