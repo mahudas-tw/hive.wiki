@@ -36,3 +36,5 @@ git fetch
 git pull origin main
 ```
 
+GitHub的帳號與token盡量不要用個人的，請用公用的。  
+公用的帳號與token須設定時跟主管索取。
